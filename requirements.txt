@@ -1,0 +1,18 @@
+# Analysis and visualization
+numpy
+pandas
+matplotlib>=3.4
+seaborn
+scipy
+statsmodels
+
+# Machine learning and clustering
+scikit-learn>=1.2
+kmodes
+
+# Dataset retrieval
+ucimlrepo
+
+# Notebook environment
+notebook
+ipykernel
