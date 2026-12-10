@@ -105,5 +105,5 @@ Open `diabetes_readmission_project_.ipynb`, select the appropriate Python kernel
 
 ## Outputs
 
-The notebook produces statistical summaries, adjusted odds ratios, classification and cross-validation results, ROC and precision–recall curves, permutation importance plots, patient profiles, and clustering evaluation results. The final section exports paper figures as PNG files at 300 DPI.
+The notebook produces statistical summaries, adjusted odds ratios, classification and cross-validation results, ROC and precision–recall curves, permutation importance plots, patient profiles, and clustering evaluation results. 
 
